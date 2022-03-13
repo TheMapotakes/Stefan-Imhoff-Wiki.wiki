@@ -1,2 +1,2 @@
-# Welcome to Stefan Imhoff Wiki! Where the tools start!
-Hello there! Lets start with the Tools!
+# Welcome to Stefan Imhoff Wiki! Where do the items start!
+Hello there! Let's start with the tutorials first!
